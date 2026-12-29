@@ -36,7 +36,7 @@ services:
  shipping:
   build: ./shipping
   image: mysql:1.0.0
-  container_name: mysql
+  container_name: shipping
   environment:
    CART_ENDPOINT: "cart:8080"
    DB_HOST: "mysql"

@@ -24,10 +24,13 @@ services:
   build: ./cart
   container_name: cart
   environment:
-    ENV REDIS_HOST: "redis"
+    sREDIS_HOST: "redis"
     CATALOGUE_HOST: "catalogue"
     CATALOGUE_PORT: "8080"
-
+ mysql:
+  build: ./mysql
+  image: mysql:1..0.0
+  container_name: mysql
 
 # docker network create roboshops
 

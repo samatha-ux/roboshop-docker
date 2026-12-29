@@ -1,9 +1,8 @@
-FROM eclipse-temurin:25
+FROM maven:3.9-eclipse-temurin-17
 WORKDIR /app
 EXPOSE 8080
 COPY pom.xml .
-COPY src .
+COPY src ./src
 RUN mvn clean package
 RUN mv target/shipping.jar shipping.jar
-CMD ["java", "-jar", "/app/shipping .jar"]
-
+CMD ["java", "-jar", "/app/shipping.jar"]
